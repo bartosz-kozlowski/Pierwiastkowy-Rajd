@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Losuj pytanie – szkoła średnia</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&display=swap">
+<link rel="stylesheet" href="css/pytania-ss.css">
+</head>
+<body>
+<h1>Wyścig przez układ okresowy</h1>
+<div class="card" aria-live="polite">
+  <div class="top"><div class="q" aria-hidden="true">?</div><div class="lab">PYTANIE</div><div class="num" id="num"></div></div>
+  <div class="text" id="text"></div>
+  <div class="ans hidden" id="ans"><span>Odpowiedź: <b id="a"></b></span></div>
+</div>
+<div class="btns">
+  <button id="show">Pokaż odpowiedź</button>
+  <button class="primary" id="next">Losuj następne</button>
+</div>
+<p class="small">Pytanie czyta przeciwnik. Odpowiedź odkrywa dopiero po odpowiedzi gracza.</p>
+<script src="js/pytania-ss.js"></script>
+</body>
+</html>
